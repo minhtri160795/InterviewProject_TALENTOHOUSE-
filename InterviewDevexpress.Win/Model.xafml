@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Application Logo="ExpressAppLogo">
+  <ActionDesign>
+    <Actions>
+      <Action Id="action_Import_BOMs" QuickAccess="True" />
+    </Actions>
+  </ActionDesign>
+  <NavigationItems NavigationStyle="Accordion" ShowImages="False" DefaultChildItemsDisplayStyle="List">
+    <Items>
+      <Item Id="Default">
+        <Items>
+          <Item Id="Item_ListView" Index="0" Caption="Items" ImageName="TrackingChanges_TrackChanges" ViewId="Item_ListView" />
+          <Item Id="BOM_ListView" Index="1" ImageName="TrackingChanges_TrackChanges" />
+          <Item Id="Import_BOMs" ViewId="ImportBOMs_DetailView" IsNewNode="True" />
+        </Items>
+      </Item>
+    </Items>
+  </NavigationItems>
+  <Options UIType="TabbedMDI" FormStyle="Ribbon" />
+  <SchemaModules>
+    <SchemaModule Name="SystemModule" Version="25.1.5.0" IsNewNode="True" />
+    <SchemaModule Name="SystemWindowsFormsModule" Version="25.1.5.0" IsNewNode="True" />
+  </SchemaModules>
+</Application>
