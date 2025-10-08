@@ -22,6 +22,7 @@ namespace InterviewDevexpress.Module.DatabaseUpdate
         {
         }
         private string itemCode;
+        [RuleUniqueValue(DefaultContexts.Save, CustomMessageTemplate = "ItemCode đã tồn tại, vui lòng nhập mã khác!")]
         [Size(10)]
         [RuleRequiredField(DefaultContexts.Save, CustomMessageTemplate = "Item code không được để trống!")]
         public string ItemCode
